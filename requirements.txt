@@ -1,0 +1,8 @@
+numpy
+Pillow
+flask
+requests
+yt-dlp
+imageio-ffmpeg
+uharfbuzz
+freetype-py
